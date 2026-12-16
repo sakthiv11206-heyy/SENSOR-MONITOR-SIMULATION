@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Process valid sensor data,Output generated correctly,PASS,Program output screenshot
+T02,Missing or empty input,Handle missing input safely,Verified manually,PASS,Testing notes
+T03,Constraint violation,Generate alert when value exceeds threshold,ALERT displayed,PASS,Program output screenshot
